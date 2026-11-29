@@ -191,7 +191,8 @@
       { text: 'Turla/Secret Blizzard - Cereal hijacks Exchange mail (Russia FSB), hit Kazakhstan govt', from: 'Europe', to: 'Asia' },
       { text: 'Bitter/TA397 - PapRAT backdoor hits South Asia govt/energy, traces in S. Korea (Fortinet)', from: 'Asia', to: 'Southeast Asia' },
       { text: 'ShadowCloud - GitDoor/GraphDoor cloud C2 (Chinese-speaking actor suspected, Kaspersky)', from: 'Asia', to: 'Africa' },
-      { text: 'AuditTeam - OpsAgent BYOVD ransomware hit orgs in China, Finland, Italy, Senegal (Kaspersky)', from: 'Asia', to: 'Africa' }
+      { text: 'AuditTeam - OpsAgent BYOVD ransomware hit orgs in China, Finland, Italy, Senegal (Kaspersky)', from: 'Asia', to: 'Africa' },
+      { text: 'UNK_DeadDrop/Trigram - antd-img-crop GitHub hijack (DPRK), hit AI/Web3 devs in Europe & US (Stormshield)', from: 'Asia', to: 'Europe' }
     ];
 
     // only spawn between nodes that are currently on the visible hemisphere -
