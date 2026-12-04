@@ -194,7 +194,8 @@
       { text: 'AuditTeam - OpsAgent BYOVD ransomware hit orgs in China, Finland, Italy, Senegal (Kaspersky)', from: 'Asia', to: 'Africa' },
       { text: 'UNK_DeadDrop/Trigram - antd-img-crop GitHub hijack (DPRK), hit AI/Web3 devs in Europe & US (Stormshield)', from: 'Asia', to: 'Europe' },
       { text: 'YAM Store/Storm-3119 - Chinese-speaking IAB, 1B+ phishing msgs hit US/Japan', from: 'Asia', to: 'North America' },
-      { text: 'ARMORY CASTLE/UNC5221 - PHP2Shell-to-root chain hits Check Point gateways in Israel (Check Point Research)', from: 'Asia', to: 'Asia' }
+      { text: 'ARMORY CASTLE/UNC5221 - PHP2Shell-to-root chain hits Check Point gateways in Israel (Check Point Research)', from: 'Asia', to: 'Asia' },
+      { text: 'MONAI Label 0-day - Cairn AI agents rooted a university server (China-nexus, Amazon)', from: 'Asia', to: 'Asia' }
     ];
 
     // only spawn between nodes that are currently on the visible hemisphere -
