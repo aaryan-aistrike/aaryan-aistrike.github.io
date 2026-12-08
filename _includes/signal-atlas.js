@@ -163,6 +163,7 @@
       { text: 'Exilware/BraZetsu - Brazilian IAB targets LATAM & Iberia (Group-IB attribution)', from: 'South America', to: 'Europe' },
       { text: 'UTA0560 - GRIMWEDGE via chained Chrome/Windows 0-days (China-linked, hit US NGOs)', from: 'Asia', to: 'North America' },
       { text: 'PaperCut AI-agent swarm - Russian-speaking actor (GreyNoise), US hit hardest of 48 countries', from: 'Europe', to: 'North America' },
+      { text: 'CVE-2026-76466 Cisco Expressway root RCE - Russian org breached via static cluster cookie (F6)', from: 'North America', to: 'Europe' },
       { text: 'Mirage Kitten/UNC1549 - fake-recruiter RATs (Iran), hit aviation/fintech in Egypt & Ethiopia', from: 'Asia', to: 'Africa' },
       { text: 'Qilin - PAN-OS/Check Point VPN 0-day (Russian-speaking RaaS), 370+ N. America hits H1 2026', from: 'Europe', to: 'North America' },
       { text: 'Clop - PTC Windchill/FlexPLM RCE (CIS-based group), hit GE, Philips, Shell (CVE-2026-12569)', from: 'Europe', to: 'North America' },
