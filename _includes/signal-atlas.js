@@ -197,7 +197,8 @@
       { text: 'YAM Store/Storm-3119 - Chinese-speaking IAB, 1B+ phishing msgs hit US/Japan', from: 'Asia', to: 'North America' },
       { text: 'ARMORY CASTLE/UNC5221 - PHP2Shell-to-root chain hits Check Point gateways in Israel (Check Point Research)', from: 'Asia', to: 'Asia' },
       { text: 'MONAI Label 0-day - Cairn AI agents rooted a university server (China-nexus, Amazon)', from: 'Asia', to: 'Asia' },
-      { text: 'Caspian Raven - Plink/cloudflared tunnels steal Exchange mail (Russia-aligned)', from: 'Europe', to: 'Asia' }
+      { text: 'Caspian Raven - Plink/cloudflared tunnels steal Exchange mail (Russia-aligned)', from: 'Europe', to: 'Asia' },
+      { text: 'UAT-7810 - LapDogs ORB network (China-nexus) leases router infra to Taiwan-focused UAT-5918', from: 'Asia', to: 'Asia' }
     ];
 
     // only spawn between nodes that are currently on the visible hemisphere -
