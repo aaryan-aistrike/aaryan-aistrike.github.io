@@ -200,7 +200,8 @@
       { text: 'Caspian Raven - Plink/cloudflared tunnels steal Exchange mail (Russia-aligned)', from: 'Europe', to: 'Asia' },
       { text: 'UAT-7810 - LapDogs ORB network (China-nexus) leases router infra to Taiwan-focused UAT-5918', from: 'Asia', to: 'Asia' },
       { text: 'Patchwork - BADNEWS backdoor (India-nexus) hit 123 orgs, 100+ in Pakistan (Group-IB)', from: 'Asia', to: 'Asia' },
-      { text: 'Rusty Boots - RandReaper UEFI wiper (Iran-aligned, ESET) hit an Israeli defense-linked firm', from: 'Asia', to: 'Asia' }
+      { text: 'Rusty Boots - RandReaper UEFI wiper (Iran-aligned, ESET) hit an Israeli defense-linked firm', from: 'Asia', to: 'Asia' },
+      { text: 'PLUME CASTLE - FLASHHILL NetScaler bootkit survives firmware upgrades (China-linked, GTIG)', from: 'Asia', to: 'North America' }
     ];
 
     // only spawn between nodes that are currently on the visible hemisphere -
