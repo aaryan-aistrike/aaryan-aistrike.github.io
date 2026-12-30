@@ -203,7 +203,8 @@
       { text: 'Rusty Boots - RandReaper UEFI wiper (Iran-aligned, ESET) hit an Israeli defense-linked firm', from: 'Asia', to: 'Asia' },
       { text: 'PLUME CASTLE - FLASHHILL NetScaler bootkit survives firmware upgrades (China-linked, GTIG)', from: 'Asia', to: 'North America' },
       { text: 'Emperador/Imperialis - SystemKiller BYOVD hits Asia financial firm, pivots to sister company (Symantec)', from: 'Europe', to: 'Asia' },
-      { text: 'StormBamboo/Evasive Panda - Nepal/Tibet flood-lure phishing hits 200+ orgs (Volexity)', from: 'Asia', to: 'Asia' }
+      { text: 'StormBamboo/Evasive Panda - Nepal/Tibet flood-lure phishing hits 200+ orgs (Volexity)', from: 'Asia', to: 'Asia' },
+      { text: 'Storm-2453/Secret Blizzard - ShadowWraith backdoor (Russia FSB) hits Asia/Mideast (Microsoft)', from: 'Europe', to: 'Asia' }
     ];
 
     // only spawn between nodes that are currently on the visible hemisphere -
